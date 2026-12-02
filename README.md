@@ -354,3 +354,9 @@ the sealed local tarball through its
 integrity verification and no long-lived write token. Rollback is to disable
 `cd.yml`; it never restores the retired token or contributor path.
 <!-- END PLASIUS RELEASE INTEGRITY -->
+
+## Tokenless publication
+
+Releases use this repository’s main `cd.yml` workflow and protected production environment with npm Trusted Publishing. The publishing job pins the reviewed npm client, rechecks current main immediately before publication, and isolates empty npm configuration. See the [release guard design](docs/design/tokenless-release-guards.md).
+
+`npm run audit:all` runs the existing type, lint, dependency, npm and test audits sequentially using npm itself. It stops on the first failure and no longer needs the npm-run-all development dependency.
