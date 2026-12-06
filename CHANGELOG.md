@@ -8,6 +8,8 @@ The format is based on **[Keep a Changelog](https://keepachangelog.com/en/1.1.0/
 
 ## [Unreleased]
 
+- Refresh npm dependency lockfile to current supported stable versions (weekly maintenance, 2026-12-06). Refresh published Plasius package baselines after upstream releases.
+
 - Strengthen tokenless publication with a pinned npm client, an immediate current-main check and isolated OIDC publishing configuration.
 - Resolve the retained development process launcher to a compatible patched version and verify batch-argument boundaries; replace npm-run-all with npm's sequential audit scripts, preserving all five checks and stopping on failure.
 
